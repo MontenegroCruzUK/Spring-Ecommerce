@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: Spring-Ecommerce  #  Nombre de la aplicación
+
+  datasource:             #  Configuración de la base de datos
+    url: jdbc:mysql://localhost:3306/db_ecommerce
+    username: root
+    password: ""          #  Vacía por defecto, no recomendado en producción
+
+
+  jpa:                    #  Configuración de JPA/Hibernate
+    database-platform: org.hibernate.dialect.MySQLDialect
+    hibernate:
+      ddl-auto: create-drop  # Crea y elimina tablas al iniciar/cerrar (solo para desarrollo)
+    show-sql: true           # Muestra las consultas SQL en consola
+    properties:
+      hibernate:
+        format_sql: true     # Formatea las consultas para que sean legibles
